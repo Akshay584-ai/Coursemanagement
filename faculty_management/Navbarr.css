@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #1b1a1c;
+  padding: 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #0f0d7e;
+  font-weight: bold;
+}
+
+.navbar a.active {
+  color: #0ac519;
+}
+
+m {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input, textarea {
+  padding: 6px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 8px;
+  background-color: rgb(128, 0, 49);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
